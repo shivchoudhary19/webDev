@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Color Box</title>
+  <style>
+    #box {
+      width: 200px;
+      height: 200px;
+      background-color: yellow;
+      margin-bottom: 15px;
+      border: 2px solid black;
+    }
+  </style>
+</head>
+<body>
+  <div id="box"></div>
+
+  <button id="defaultBtn">Default</button>
+  <button id="blueBtn">Blue</button>
+  <button id="redBtn">Red</button>
+
+  <script>
+    const box = document.getElementById("box");
+    const defaultBtn = document.getElementById("defaultBtn");
+    const blueBtn = document.getElementById("blueBtn");
+    const redBtn = document.getElementById("redBtn");
+
+    defaultBtn.addEventListener("click", function () {
+      box.style.backgroundColor = "yellow";
+    });
+
+    blueBtn.addEventListener("click", function () {
+      box.style.backgroundColor = "blue";
+    });
+
+    redBtn.addEventListener("click", function () {
+      box.style.backgroundColor = "red";
+    });
+  </script>
+</body>
+</html>
